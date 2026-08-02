@@ -11,7 +11,7 @@ class Settings(BaseSettings):
     sample_data_path: Path = PROJECT_ROOT / "data" / "sample" / "churn_sample.csv"
     model_artifact_path: Path = PROJECT_ROOT / "models" / "churn_model.joblib"
     random_seed: int = 42
-
+ 
     model_config = {"env_prefix": "CHURN_"}
 
 
